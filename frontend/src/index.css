@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+  
+  body {
+    @apply bg-gray-950 text-gray-100 font-sans;
+    background: radial-gradient(ellipse at top left, #0f0f2e 0%, #05050f 60%);
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0a0a25;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #26c6c6;
+    border-radius: 3px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-gray-900 border border-gray-800 rounded-2xl p-6;
+    background: linear-gradient(135deg, rgba(26,26,64,0.8) 0%, rgba(10,10,37,0.9) 100%);
+    backdrop-filter: blur(10px);
+  }
+
+  .card-glow {
+    @apply card;
+    box-shadow: 0 0 0 1px rgba(38, 198, 198, 0.1), 0 4px 20px rgba(38, 198, 198, 0.05);
+  }
+
+  .card-glow:hover {
+    box-shadow: 0 0 0 1px rgba(38, 198, 198, 0.3), 0 8px 40px rgba(38, 198, 198, 0.1);
+    transition: box-shadow 0.3s ease;
+  }
+
+  .btn-primary {
+    @apply bg-teal-500 hover:bg-teal-600 text-gray-950 font-semibold px-6 py-3 rounded-xl transition-all duration-200;
+    box-shadow: 0 4px 15px rgba(38, 198, 198, 0.3);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(38, 198, 198, 0.4);
+  }
+
+  .btn-secondary {
+    @apply bg-gray-800 hover:bg-gray-700 text-gray-100 font-semibold px-6 py-3 rounded-xl transition-all duration-200 border border-gray-700;
+  }
+
+  .btn-danger {
+    @apply bg-red-600 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-xl transition-all duration-200;
+  }
+
+  .input-field {
+    @apply w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-gray-100 placeholder-gray-500 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500 transition-colors duration-200;
+  }
+
+  .badge-low {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-green-900/50 text-green-400 border border-green-800;
+  }
+
+  .badge-moderate {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-yellow-900/50 text-yellow-400 border border-yellow-800;
+  }
+
+  .badge-high {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-red-900/50 text-red-400 border border-red-800;
+  }
+
+  .section-title {
+    @apply font-display text-2xl font-bold text-gray-100 mb-2;
+  }
+
+  .section-subtitle {
+    @apply text-gray-400 text-sm mb-6;
+  }
+}
