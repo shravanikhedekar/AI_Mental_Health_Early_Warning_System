@@ -241,4 +241,4 @@ Always consult a qualified mental health professional.
 
 ---
 
-*Built with ❤️ as MCA Major Project*
+
